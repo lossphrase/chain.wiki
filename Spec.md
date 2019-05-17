@@ -1,4 +1,4 @@
-# Chain API
+# Chain Spec
 
 - 基本的に [HAL](https://www.ietf.org/archive/id/draft-kelly-json-hal-08.txt) に従います。
 - ルートパスは `https://<chain-api>/api/` です。
@@ -225,8 +225,6 @@ _WIP_
 }
 ```
 
-**WIP**
-
-## リクエスト
+...
 
 **WIP**
