@@ -1,6 +1,6 @@
 # Chain Spec
 
-- 基本的に [HAL](https://www.ietf.org/archive/id/draft-kelly-json-hal-08.txt) に従います。
+- [HAL](https://www.ietf.org/archive/id/draft-kelly-json-hal-08.txt) に従います。
 - ルートパスは `https://<chain-api>/api/` です。
 
 ## 概要
@@ -95,7 +95,7 @@ _WIP_
   },
   "_embedded": {
     "application/vnd.lossphrase.chain.user": ["@user"],
-    "": ["@application"],
+    "application/vnd.lossphrase.chain.application": ["@application"],
     "application/vnd.lossphrase.chain.media": ["@media"]
   }
 }
