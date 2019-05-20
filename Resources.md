@@ -1,5 +1,3 @@
-## Resource Models
-
 以下に示されるリソース名の一部には、 省略のため `type` が置き換えられているものがあります。<br>
 例えば、リソース名が `@echo` であれば、本来のリソース名は `application/vnd.lossphrase.chain.echo` となります。
 
@@ -174,7 +172,6 @@
   "size": 1024,
   "createdAt": "2019-01-01T00:00:00.000Z",
   "updatedAt": "2019-01-01T00:00:00.000Z",
-  "deletedAt": null,
   "_links": {
     "self": {
       "href": "/files/914d2010-f805-4b01-9a15-c8ec34d3e8a6",
